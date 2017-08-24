@@ -20,6 +20,14 @@ Le _frontend_ recueil le nombre de billets à générer de la part de l'utilisat
 
 Les routines de génération des billets devront exister au moins en version mono-thread ou mono-processus dans un langage de programmation donné. Il pourra donc exister des variantes (à langage de programmation égal) en fonction des possibilités matérielles de la plateforme de test.
 
-Pour plus de clarté, le _frontend_ transmettra le nombre de billets à générer à la routine du _core_ de manière identique à toutes les autres quel que soit le langage. Ainsi la routine n'aura qu'à acquérir ce nombre et à charger dans sa mémoire le fichier contenant le texte de la licence GPL (sa taille est connue par avance). 
+Pour plus de clarté, le _frontend_ transmettra le nombre de billets à générer à la routine du _core_ de manière identique à toutes les autres quel que soit le langage. Ainsi la routine n'aura qu'à acquérir ce nombre et à charger dans sa mémoire le fichier contenant le texte de la licence GPL (sa taille est connue par avance).
+
+### Avancement du projet
+
+Grosse interrogation sur la nature de l'interface utilisateur : ligne de commande ou console ? Tout en anglais ou bien internationalisation en fonction de la variable d'environnement LANG ?
+
+### Événements notables
+2017-08-24 : Apport de la routine en Haskell par Guibou.
+ 
 
 
