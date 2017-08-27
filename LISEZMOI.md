@@ -10,17 +10,17 @@ Ce projet a deux parties :
 
 1. Le _frontend_ : interface utilisateur qui ne sert juste qu'à recueillir les choix de l'utilisateur puis à lui délivrer les résultats. Il est codée en Fortran mais aurait pu l'être tout aussi bien en C. Le _frontend_, après une période de mise au point, ne devrait plus évoluer dans le futur (sauf en cas d’internationalisation).
 
-2. Le _core_ : est un assortiment de routines écrites en divers langages de programmation exécutant toutes strictement la même tache de génération de billets de blog statique. Cette partie sera en perpétuel changement en fonction des apports de contributeurs dans un langage de programmation donné.
+2. Le _backend_ : est un assortiment de routines écrites en divers langages de programmation exécutant toutes strictement la même tache de génération de billets de blog statique. Cette partie sera en perpétuel changement en fonction des apports de contributeurs dans un langage de programmation donné.
 
 ### Cahier des charges du _frontend_
 
 Le _frontend_ recueil le nombre de billets à générer de la part de l'utilisateur. Il veille à ce qu'il y ait de la place suffisante sur le système de fichier. Il enclenche ensuite un _timer_ et transmet l'ordre de génération à la routine choisie par l'utilisateur. Une fois la tâche effectuée par la routine, il arrête le _timer_ et délivre les résultats à l'utilisateur. Enfin, soit il détruits les fichiers générés soit il les regroupe dans un fichier archive.
 
-### Cahier des charges du _core_
+### Cahier des charges du _backend_
 
 Les routines de génération des billets devront exister au moins en version mono-thread ou mono-processus dans un langage de programmation donné. Il pourra donc exister des variantes (à langage de programmation égal) en fonction des possibilités matérielles de la plateforme de test.
 
-Pour plus de clarté, le _frontend_ transmettra le nombre de billets à générer à la routine du _core_ de manière identique à toutes les autres quel que soit le langage. Ainsi la routine n'aura qu'à acquérir ce nombre et à charger dans sa mémoire le fichier contenant le texte de la licence GPL (sa taille est connue par avance).
+Pour plus de clarté, le _frontend_ transmettra le nombre de billets à générer à la routine du _backend_ de manière identique à toutes les autres quel que soit le langage. Ainsi la routine n'aura qu'à acquérir ce nombre et à charger dans sa mémoire le fichier contenant le texte de la licence GPL (sa taille est connue par avance).
 
 ### Avancement du projet
 
