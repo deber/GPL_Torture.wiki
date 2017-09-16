@@ -28,6 +28,7 @@ Grosse interrogation sur la nature de l'interface utilisateur : ligne de command
 
 ### Événements notables
 2017-08-24 : Apport de la routine en Haskell par Guibou.
+2017-09-16 : Réécriture totale pour intégrer les appels système fork(), execvp() et wait().
  
 
 
