@@ -27,8 +27,8 @@ Pour plus de clarté, le _frontend_ transmettra le nombre de billets à génére
 Grosse interrogation sur la nature de l'interface utilisateur : ligne de commande ou console ? Tout en anglais ou bien internationalisation en fonction de la variable d'environnement LANG ?
 
 ### Événements notables
-2017-08-24 : Apport de la routine en Haskell par Guibou.
-2017-09-16 : Réécriture totale pour intégrer les appels système fork(), execvp() et wait().
+  2017-08-24 : Apport de la routine en Haskell par Guibou.
+  2017-09-16 : Réécriture totale pour intégrer les appels système fork(), execvp() et wait().
  
 
 
